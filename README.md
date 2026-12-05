@@ -3,7 +3,7 @@
 Microsoft 365 developer working with **SharePoint Framework (SPFx)**, **Power Platform** and **Dataverse**,
 and building modern web apps with **React** and **TypeScript**.
 
-🌐 [rampaladugu.com](https://rampaladugu.com/) · 📚 [My Knowledge Base](https://github.com/RamPrashanthPaladugu/knowledge-base)
+🌐 [rampaladugu.com](https://rampaladugu.com/) · 💼 [LinkedIn](https://www.linkedin.com/in/ramprashanthpaladugu/) · 📚 [My Knowledge Base](https://github.com/RamPrashanthPaladugu/knowledge-base)
 
 ## 🛠️ Tech stack
 
