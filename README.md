@@ -3,7 +3,7 @@
 Microsoft 365 developer working with **SharePoint Framework (SPFx)**, **Power Platform** and **Dataverse**,
 and building modern web apps with **React** and **TypeScript**.
 
-🌐 [rampaladugu.com](https://rampaladugu.com/) · 💼 [LinkedIn](https://www.linkedin.com/in/ramprashanthpaladugu/) · 📚 [My Knowledge Base](https://github.com/RamPrashanthPaladugu/knowledge-base)
+🌐 [rampaladugu.com](https://rampaladugu.com/) · 💼 [LinkedIn](https://www.linkedin.com/in/ramprashanthpaladugu/)
 
 ## 🛠️ Tech stack
 
@@ -21,8 +21,3 @@ and building modern web apps with **React** and **TypeScript**.
 | Project | What it does | Stack |
 |---|---|---|
 | [spfx-dataverse-employee-crud](https://github.com/RamPrashanthPaladugu/spfx-dataverse-employee-crud) | SharePoint web part for managing employee records, backed by a Microsoft Dataverse table | SPFx · React · Fluent UI · Dataverse |
-
-## 📚 Knowledge Base
-
-I keep my notes, labs and code snippets in one public place:
-**[knowledge-base](https://github.com/RamPrashanthPaladugu/knowledge-base)** — Microsoft 365, SharePoint, Power Platform, web development and more.
